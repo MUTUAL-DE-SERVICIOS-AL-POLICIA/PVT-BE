@@ -23,7 +23,7 @@
                         @if(isset($unit1))
                         {!! $unit1 !!}
                         @endif
-                        {{ $unit ?? 'UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL, CUOTA MORTUORIA Y AUXILIO MORTUORIO' }}
+                        {{ $unit ?? 'UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA MORTUORIA Y AUXILIO MORTUORIO' }}
                     </span>
                 </th>
                 <th class="w-20 no-padding no-margins align-top">
