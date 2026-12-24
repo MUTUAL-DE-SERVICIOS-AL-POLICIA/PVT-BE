@@ -363,7 +363,7 @@ Route::group(['middleware' => ['auth']], function () {
 
       $institution = 'MUTUAL DE SERVICIOS AL POLICÍA "MUSERPOL"';
       $direction = "DIRECCIÓN DE BENEFICIOS ECONÓMICOS";
-      $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
+      $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
       $title = "Cálculo preliminar de fondo de retiro";
 
 
@@ -401,7 +401,7 @@ Route::group(['middleware' => ['auth']], function () {
       $year = Carbon::now()->year;
       $institution = 'MUTUAL DE SERVICIOS AL POLICÍA "MUSERPOL"';
       $direction = "DIRECCIÓN DE BENEFICIOS ECONÓMICOS";
-      $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
+      $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
       $title = "TRÁMITES BENEFICIOS ECONÓMICOS - FONDO DE RETIRO POLICIAL SOLIDARIO";
       $retirement_funds = RetirementFund::leftJoin('ret_fun_correlatives', 'retirement_funds.id', '=', 'ret_fun_correlatives.retirement_fund_id')
         ->where('retirement_funds.wf_state_current_id', 26)
@@ -468,7 +468,7 @@ Route::group(['middleware' => ['auth']], function () {
       $year = Carbon::now()->year;
       $institution = 'MUTUAL DE SERVICIOS AL POLICÍA "MUSERPOL"';
       $direction = "DIRECCIÓN DE BENEFICIOS ECONÓMICOS";
-      $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
+      $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
       $title = "TRÁMITES BENEFICIOS ECONÓMICOS - FONDO DE RETIRO POLICIAL SOLIDARIO";
       $retirement_funds = RetirementFund::leftJoin('ret_fun_correlatives', 'retirement_funds.id', '=', 'ret_fun_correlatives.retirement_fund_id')
         ->where('retirement_funds.wf_state_current_id', 47)
@@ -511,7 +511,7 @@ Route::group(['middleware' => ['auth']], function () {
       $year = Carbon::now()->year;
       $institution = 'MUTUAL DE SERVICIOS AL POLICÍA "MUSERPOL"';
       $direction = "DIRECCIÓN DE BENEFICIOS ECONÓMICOS";
-      $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
+      $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
       $title = "TRÁMITES BENEFICIOS ECONÓMICOS - AUXILIO MORTUORIO";
       $quota_aids = QuotaAidMortuary::leftJoin('quota_aid_correlatives', 'quota_aid_mortuaries.id', '=', 'quota_aid_correlatives.quota_aid_mortuary_id')
         ->leftJoin('procedure_modalities', 'quota_aid_mortuaries.procedure_modality_id', '=', 'procedure_modalities.id')

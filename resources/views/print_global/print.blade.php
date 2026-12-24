@@ -22,7 +22,7 @@
                     @if(isset($unit1))
                         {!! $unit1 !!}
                     @endif
-                    {{ $unit ?? 'UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL, CUOTA MORTUORIA Y AUXILIO MORTUORIO' }}
+                    {{ $unit ?? 'UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA MORTUORIA Y AUXILIO MORTUORIO' }}
                 </span>
             </th>
             <th class="w-20 no-padding no-margins align-top">
@@ -35,7 +35,7 @@
                             </tr>
                             @if(isset($area))
                             <tr>
-                                <td class="text-center bg-grey-darker text-xxs text-white">Área</td>
+                                <td class="text-center bg-grey-darker text-xxs text-white">Rol</td>
                                 <td class="text-xs">{!! $area !!}</td>
                             </tr>
                             @endif
@@ -55,7 +55,7 @@
                     <table class="table-code align-top no-padding no-margins">
                         <tbody>
                             <tr>
-                                <td class="text-center bg-grey-darker text-xxs text-white">Área</td>
+                                <td class="text-center bg-grey-darker text-xxs text-white">Rol</td>
                                 <td class="text-xs">{!! $area !!}</td>
                             </tr>
                             <tr>

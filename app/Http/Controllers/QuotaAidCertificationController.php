@@ -214,7 +214,7 @@ class QuotaAidCertificationController extends Controller
     $institution = 'MUTUAL DE SERVICIOS AL POLICÍA "MUSERPOL"';
     $direction = "DIRECCIÓN DE BENEFICIOS ECONÓMICOS";
     $modality = $quota_aid->procedure_modality->name;
-    $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
+    $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
     $separator = Str::contains($quota_aid->procedure_modality->name, 'riesgo común') ? ' AL ' : ($quota_aid->isAid() ? ' AL ' : ' POR ');
     $title = "FORMULARIO DE SOLICITUD DE " . $quota_aid->procedure_modality->procedure_type->name . $separator . mb_strtoupper($modality);
 
@@ -602,7 +602,7 @@ class QuotaAidCertificationController extends Controller
     $namepdf = Util::getPDFName($pdftitle, $affiliate);
     $institution = 'MUTUAL DE SERVICIOS AL POLICÍA "MUSERPOL"';
     $direction = "DIRECCIÓN DE BENEFICIOS ECONÓMICOS";
-    $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
+    $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
     $title = "CERTIFICACIÓN " . $quota_aid->procedure_modality->procedure_type->second_name;
     $contributions_number = 12;
 
@@ -676,7 +676,7 @@ class QuotaAidCertificationController extends Controller
     $namepdf = Util::getPDFName($pdftitle, $affiliate);
     $institution = 'MUTUAL DE SERVICIOS AL POLICÍA "MUSERPOL"';
     $direction = "DIRECCIÓN DE BENEFICIOS ECONÓMICOS";
-    $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
+    $unit = "UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA MORTUORIA Y AUXILIO MORTUORIO";
     $title = "CERTIFICACIÓN " . $quota_aid->procedure_modality->procedure_type->second_name;
     $contributions_number = count($contributions);
    // dd($contributions_number);
