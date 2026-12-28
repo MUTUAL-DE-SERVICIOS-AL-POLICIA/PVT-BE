@@ -23,7 +23,7 @@
                     <span class="font-semibold uppercase leading-tight text-md" >
                         {{ $institution ?? 'MUTUAL DE SERVICIOS AL POLICÍA "MUSERPOL"' }} <br>
                         {{ $direction ?? 'DIRECCIÓN DE BENEFICIOS ECONÓMICOS' }} <br>
-                        {{ $unit ?? 'UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA MORTUORIA Y AUXILIO MORTUORIO' }}
+                        {{ $unit ?? 'UNIDAD DE OTORGACIÓN DE FONDO DE RETIRO POLICIAL SOLIDARIO, CUOTA Y AUXILIO MORTUORIO' }}
                     </span>
                 </th>
                 <th class="w-20 no-padding no-margins align-top">
